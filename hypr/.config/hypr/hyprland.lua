@@ -21,6 +21,8 @@ hl.monitor({
   mode = "3440x1440@180",
   position = "0x0",
   scale = 1,
+  bitdepth = 10,
+  cm = "auto",
 })
 
 hl.monitor({
