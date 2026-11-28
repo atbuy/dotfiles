@@ -33,6 +33,14 @@ hl.monitor({
   transform = 1,
 })
 
+-- Disable HDR to avoid flashing on fullscreen
+hl.config({
+  render = {
+    cm_auto_hdr = 0,
+  },
+})
+
+
 
 ---------------------
 ---- MY PROGRAMS ----
